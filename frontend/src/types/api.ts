@@ -1,0 +1,135 @@
+export type JobStatus = 
+  | 'queued' 
+  | 'processing' 
+  | 'needs_review' 
+  | 'completed' 
+  | 'rejected' 
+  | 'failed';
+
+export type JobStage = 
+  | 'upload' 
+  | 'triage' 
+  | 'cropping' 
+  | 'extraction' 
+  | 'validation' 
+  | 'assembly' 
+  | 'review' 
+  | 'persistence' 
+  | 'completed';
+
+export interface DocumentJobSummary {
+  job_id: string;
+  filename: string;
+  file_size: number;
+  status: JobStatus;
+  current_stage: JobStage;
+  progress_percentage: number;
+  total_pages: number;
+  awb_pages_count: number;
+  waybill_count: number;
+  output_file_path?: string | null;
+  error_message?: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface PageClassification {
+  page_number: number;
+  is_awb: boolean;
+  detected_sections_count: number;
+  borderline_notice?: string | null;
+  page_image_url: string;
+}
+
+export interface JobDetailResponse extends DocumentJobSummary {
+  pages: PageClassification[];
+}
+
+export interface WaybillFields {
+  airline_prefix: string;
+  awb_number: string;
+  shipper_name: string;
+  shipper_address: string;
+  shipper_city?: string | null;
+  shipper_state_province?: string | null;
+  shipper_postal_code?: string | null;
+  shipper_country: string;
+  consignee_name: string;
+  consignee_address: string;
+  consignee_city?: string | null;
+  consignee_state_province?: string | null;
+  consignee_postal_code?: string | null;
+  consignee_country: string;
+  issuing_agent_name?: string | null;
+  issuing_agent_city?: string | null;
+}
+
+export interface MissingField {
+  field_name: keyof WaybillFields;
+  field_label: string;
+  reason: string;
+}
+
+export interface ValidationIssue {
+  field: string;
+  message: string;
+}
+
+export interface ReviewSessionData {
+  job_id: string;
+  waybill_id: string;
+  page_number: number;
+  crop_image_url: string;
+  page_image_url: string;
+  fields: WaybillFields;
+  missing_fields: MissingField[];
+  validation_issues: ValidationIssue[];
+}
+
+export interface FieldValidationRequest {
+  field_name: string;
+  value: string;
+}
+
+export interface FieldValidationResponse {
+  is_valid: boolean;
+  field: string;
+  error_message?: string | null;
+}
+
+export interface ReviewSubmissionRequest {
+  injected_fields: Partial<WaybillFields>;
+  action: 'approve' | 'reject' | 'skip';
+}
+
+export interface SystemHealth {
+  web_server_status: 'healthy' | 'degraded';
+  fastmcp_status: 'connected' | 'spawning' | 'disconnected';
+  fastmcp_url: string;
+  fastmcp_pid?: number | null;
+  gemini_api_configured: boolean;
+  output_dir_writable: boolean;
+  active_workers: number;
+  queued_jobs_count: number;
+}
+
+export interface JobProgressEvent {
+  job_id: string;
+  filename: string;
+  status: JobStatus;
+  stage: JobStage;
+  progress: number;
+  message?: string | null;
+  total_pages?: number;
+  awb_pages_count?: number;
+  waybill_count?: number;
+  output_file_path?: string | null;
+  error_message?: string | null;
+}
+
+export interface JobsListResponse {
+  total: number;
+  limit: number;
+  offset: number;
+  jobs: DocumentJobSummary[];
+}

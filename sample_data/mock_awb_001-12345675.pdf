@@ -1,0 +1,339 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R /F4 7 0 R >> >> /Contents 8 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+8 0 obj
+<< /Length 14161 >>
+stream
+0.00 G
+0.00 g
+0.60 w
+BT /F4 9.5 Tf 67.83 804.95 Td (001) Tj ET
+88.06 815.06 m 88.06 801.58 l S
+BT /F4 9.5 Tf 91.63 804.95 Td (MIA) Tj ET
+114.84 815.06 m 114.84 801.58 l S
+BT /F4 9.5 Tf 117.81 804.95 Td (12345675) Tj ET
+BT /F4 9.5 Tf 309.4 804.95 Td (001-12345675) Tj ET
+BT /F2 6.5 Tf 459.15 805.79 Td ([MOCK TEST SAMPLE]) Tj ET
+65.45 78.31 452.2 723.27 re S
+285.6 801.58 m 285.6 510.25 l S
+65.45 728.33 m 517.65 728.33 l S
+177.31 801.58 m 177.31 780.53 l S
+177.31 780.53 m 285.6 780.53 l S
+BT /F1 5.2 Tf 69.02 794.85 Td (Shipper's Name and Address) Tj ET
+BT /F1 5.2 Tf 200.26 794.85 Td (Shipper's Account Number) Tj ET
+BT /F3 7.2 Tf 184.45 783.9 Td (MOCK-SHP-0001) Tj ET
+BT /F4 7.8 Tf 69.02 771.27 Td (ACME MOCK LOGISTICS CORP \(FAKE\)) Tj ET
+BT /F4 7.8 Tf 69.02 759.9 Td (742 EXAMPLE CARGO PLAZA) Tj ET
+BT /F4 7.8 Tf 69.02 748.54 Td (SPRINGFIELD, TX 77001, US) Tj ET
+BT /F4 7.8 Tf 69.02 737.17 Td (TE +15550100199   EIN 00-0000000) Tj ET
+65.45 655.08 m 517.65 655.08 l S
+177.31 728.33 m 177.31 707.28 l S
+177.31 707.28 m 285.6 707.28 l S
+BT /F1 5.2 Tf 69.02 721.59 Td (Consignee's Name and Address) Tj ET
+BT /F1 5.2 Tf 197.66 721.59 Td (Consignee's Account Number) Tj ET
+BT /F3 7.2 Tf 184.45 710.65 Td (MOCK-CNE-0002) Tj ET
+BT /F4 7.8 Tf 69.02 698.02 Td (EXAMPLE DEMO IMPORTS LTDA \(FAKE\)) Tj ET
+BT /F4 7.8 Tf 69.02 686.65 Td (AV. EXEMPLO 500, BLOCO B, 3 ANDAR) Tj ET
+BT /F4 7.8 Tf 69.02 675.28 Td (01000-000 SAMPLEVILLE SP, BRAZIL) Tj ET
+BT /F4 7.8 Tf 69.02 663.92 Td (CNPJ: 00.000.000/0001-00) Tj ET
+65.45 607.92 m 285.6 607.92 l S
+BT /F1 5.2 Tf 69.02 649.18 Td (Issuing Carrier's Agent Name and City) Tj ET
+BT /F4 8.0 Tf 69.02 634.87 Td (SPEEDY MOCK AIR CARGO AGENT) Tj ET
+BT /F4 8.0 Tf 69.02 623.92 Td (100 TEST FREIGHT BLVD) Tj ET
+BT /F4 8.0 Tf 69.02 612.98 Td (SPRINGFIELD) Tj ET
+177.31 607.92 m 177.31 583.51 l S
+BT /F1 5.2 Tf 69.02 602.03 Td (Agent's IATA Code) Tj ET
+BT /F4 8.5 Tf 69.02 587.72 Td (00-0 0000/0000) Tj ET
+BT /F1 5.2 Tf 180.88 602.03 Td (Account No.) Tj ET
+BT /F4 8.5 Tf 180.88 587.72 Td (MOCK-00000) Tj ET
+285.6 738.43 m 517.65 738.43 l S
+BT /F1 5.5 Tf 289.17 794.85 Td (Not Negotiable) Tj ET
+BT /F2 9.5 Tf 289.17 784.74 Td (Air Waybill) Tj ET
+BT /F1 5.5 Tf 289.17 776.32 Td (Issued by) Tj ET
+BT /F4 8.2 Tf 348.07 779.69 Td (As Carrier \(MOCK DEMO\):) Tj ET
+BT /F4 8.2 Tf 348.07 767.9 Td (ACME MOCK AIRWAYS INC.) Tj ET
+BT /F4 8.2 Tf 348.07 756.12 Td (1000 DEMO AVIATION WAY) Tj ET
+BT /F4 8.2 Tf 348.07 744.33 Td (TESTVILLE, FL 33100) Tj ET
+BT /F1 5.3 Tf 289.17 731.7 Td (Copies 1, 2 and 3 of this Air Waybill are originals and have the same validity) Tj ET
+BT /F1 4.9 Tf 289.17 719.07 Td (It is agreed that the goods described herein are accepted in apparent good order and condition) Tj ET
+BT /F1 4.9 Tf 289.17 711.91 Td (\(except as noted\) for carriage SUBJECT TO THE CONDITIONS OF CONTRACT ON THE) Tj ET
+BT /F1 4.9 Tf 289.17 704.75 Td (REVERSE HEREOF. ALL GOODS MAY BE CARRIED BY ANY OTHER MEANS INCLUDING) Tj ET
+BT /F1 4.9 Tf 289.17 697.6 Td (ROAD OR ANY OTHER CARRIER UNLESS SPECIFIC CONTRARY INSTRUCTIONS ARE) Tj ET
+BT /F1 4.9 Tf 289.17 690.44 Td (GIVEN HEREON BY THE SHIPPER, AND SHIPPER AGREES THAT THE SHIPMENT MAY) Tj ET
+BT /F1 4.9 Tf 289.17 683.28 Td (BE CARRIED VIA INTERMEDIATE STOPPING PLACES WHICH THE CARRIER DEEMS) Tj ET
+BT /F1 4.9 Tf 289.17 676.13 Td (APPROPRIATE. THE SHIPPER'S ATTENTION IS DRAWN TO THE NOTICE CONCERNING) Tj ET
+BT /F1 4.9 Tf 289.17 668.97 Td (CARRIER'S LIMITATION OF LIABILITY. \(MOCK TEST SAMPLE - NOT A REAL CONTRACT.\)) Tj ET
+BT /F1 5.2 Tf 289.17 649.18 Td (Accounting Information) Tj ET
+BT /F3 7.5 Tf 289.17 629.82 Td (FREIGHT PREPAID - MOCK TEST ENTRY) Tj ET
+BT /F3 7.5 Tf 289.17 618.03 Td (NOT A REAL COMMERCIAL TRANSACTION) Tj ET
+65.45 583.51 m 517.65 583.51 l S
+65.45 559.93 m 517.65 559.93 l S
+65.45 534.67 m 517.65 534.67 l S
+65.45 510.25 m 517.65 510.25 l S
+65.45 463.1 m 517.65 463.1 l S
+BT /F1 5.0 Tf 69.02 577.61 Td (Airport of Departure \(Addr. of First Carrier\) and Requested Routing) Tj ET
+BT /F4 8.2 Tf 69.02 564.14 Td (SPRINGFIELD INTL AIRPORT \(MOCK\)) Tj ET
+368.9 583.51 m 368.9 559.93 l S
+368.9 583.51 m 374.85 573.4 l S
+374.85 573.4 m 452.2 573.4 l S
+452.2 573.4 m 458.15 583.51 l S
+BT /F1 5.0 Tf 307.25 577.61 Td (Reference Number) Tj ET
+BT /F4 8.5 Tf 289.17 564.14 Td (MOCKREF00001234) Tj ET
+BT /F1 5.0 Tf 377.27 577.61 Td (Optional Shipping Information) Tj ET
+BT /F3 7.5 Tf 374.85 564.14 Td (DEMO-ONLY) Tj ET
+92.22 559.93 m 92.22 534.67 l S
+199.33 559.93 m 199.33 534.67 l S
+223.12 559.93 m 223.12 534.67 l S
+240.98 559.93 m 240.98 534.67 l S
+264.77 559.93 m 264.77 534.67 l S
+127.92 559.93 m 132.69 550.67 l S
+132.69 550.67 m 194.56 550.67 l S
+194.56 550.67 m 199.33 559.93 l S
+BT /F1 5.0 Tf 69.02 554.04 Td (To) Tj ET
+BT /F4 8.5 Tf 69.02 538.88 Td (GRU) Tj ET
+BT /F1 4.8 Tf 95.2 554.04 Td (By First Carrier) Tj ET
+BT /F4 8.5 Tf 96.39 538.88 Td (XX) Tj ET
+BT /F1 4.6 Tf 137.17 554.04 Td (Routing and Destination) Tj ET
+BT /F1 5.0 Tf 202.3 554.04 Td (to) Tj ET
+BT /F4 8.5 Tf 202.3 538.88 Td (EZE) Tj ET
+BT /F1 5.0 Tf 226.1 554.04 Td (by) Tj ET
+BT /F4 8.5 Tf 226.1 538.88 Td (XX) Tj ET
+BT /F1 5.0 Tf 243.95 554.04 Td (to) Tj ET
+BT /F1 5.0 Tf 267.75 554.04 Td (by) Tj ET
+306.43 559.93 m 306.43 534.67 l S
+321.3 559.93 m 321.3 534.67 l S
+345.1 559.93 m 345.1 534.67 l S
+368.9 559.93 m 368.9 534.67 l S
+443.27 559.93 m 443.27 534.67 l S
+321.3 551.51 m 368.9 551.51 l S
+333.2 551.51 m 333.2 534.67 l S
+357.0 551.51 m 357.0 534.67 l S
+BT /F1 4.6 Tf 286.51 554.04 Td (Currency) Tj ET
+BT /F4 8.2 Tf 289.17 538.88 Td (USD) Tj ET
+BT /F1 4.3 Tf 309.26 554.04 Td (CHGS) Tj ET
+BT /F1 4.3 Tf 309.26 548.14 Td (Code) Tj ET
+BT /F1 4.5 Tf 326.45 554.04 Td (WT/VAL) Tj ET
+BT /F1 4.3 Tf 325.1 546.46 Td (PP) Tj ET
+BT /F1 4.3 Tf 337.0 546.46 Td (CO) Tj ET
+BT /F4 8.0 Tf 324.87 538.04 Td (P) Tj ET
+BT /F1 4.5 Tf 351.38 554.04 Td (Other) Tj ET
+BT /F1 4.3 Tf 348.9 546.46 Td (PP) Tj ET
+BT /F1 4.3 Tf 360.8 546.46 Td (CO) Tj ET
+BT /F4 8.0 Tf 348.67 538.04 Td (P) Tj ET
+BT /F1 4.8 Tf 373.39 554.04 Td (Declared Value for Carriage) Tj ET
+BT /F4 8.5 Tf 374.85 538.88 Td (NVD) Tj ET
+BT /F1 4.8 Tf 448.97 554.04 Td (Declared Value for Customs) Tj ET
+BT /F4 8.5 Tf 449.23 538.88 Td (NCV) Tj ET
+175.52 534.67 m 175.52 510.25 l S
+230.86 525.41 m 230.86 510.25 l S
+199.33 534.67 m 204.09 525.41 l S
+204.09 525.41 m 260.01 525.41 l S
+260.01 525.41 m 264.77 534.67 l S
+BT /F1 5.0 Tf 92.69 528.78 Td (Airport of Destination) Tj ET
+BT /F4 8.2 Tf 69.02 514.46 Td (SAMPLEVILLE \(MOCK\)) Tj ET
+BT /F1 4.8 Tf 206.85 528.78 Td (Requested Flight/Date) Tj ET
+BT /F4 8.2 Tf 178.5 514.46 Td (XX0001/01) Tj ET
+BT /F4 8.2 Tf 233.84 514.46 Td (XX0002/02) Tj ET
+351.05 534.67 m 351.05 510.25 l S
+BT /F1 4.8 Tf 295.53 528.78 Td (Amount of Insurance) Tj ET
+BT /F4 8.5 Tf 289.17 514.46 Td (XXX) Tj ET
+BT /F1 4.6 Tf 354.02 528.78 Td (INSURANCE - If carrier offers insurance, and such insurance is) Tj ET
+BT /F1 4.6 Tf 354.02 522.46 Td (requested in accordance with the conditions thereof, indicate amount) Tj ET
+BT /F1 4.6 Tf 354.02 516.15 Td (to be insured in figures in box marked 'Amount of Insurance'.) Tj ET
+BT /F1 5.0 Tf 69.02 504.36 Td (Handling Information) Tj ET
+BT /F4 7.8 Tf 69.02 492.57 Td (MOCK TEST DOCUMENT - FAKE DATA FOR SOFTWARE TESTING ONLY) Tj ET
+BT /F4 7.8 Tf 69.02 481.62 Td (DEMO PACKING: 3X SAMPLE CARTONS - NON-REAL SHIPMENT) Tj ET
+BT /F4 7.8 Tf 69.02 470.68 Td (HS CODE: 00000000) Tj ET
+458.15 486.68 m 517.65 486.68 l S
+458.15 486.68 m 458.15 463.1 l S
+BT /F1 5.0 Tf 484.15 480.78 Td (SCI) Tj ET
+BT /F4 8.5 Tf 485.35 467.31 Td (X) Tj ET
+65.45 437.84 m 517.65 437.84 l S
+65.45 271.12 m 517.65 271.12 l S
+92.22 463.1 m 92.22 271.12 l S
+133.88 463.1 m 133.88 271.12 l S
+143.99 463.1 m 143.99 271.12 l S
+190.4 463.1 m 190.4 271.12 l S
+246.92 463.1 m 246.92 271.12 l S
+300.48 463.1 m 300.48 271.12 l S
+377.82 463.1 m 377.82 271.12 l S
+143.99 451.31 m 190.4 451.31 l S
+153.51 451.31 m 153.51 271.12 l S
+246.92 439.52 m 300.48 461.42 l S
+65.45 294.7 m 133.88 294.7 l S
+300.48 294.7 m 377.82 294.7 l S
+BT /F1 4.6 Tf 71.64 455.52 Td (No. of) Tj ET
+BT /F1 4.6 Tf 71.64 448.79 Td (Pieces) Tj ET
+BT /F1 4.6 Tf 75.09 442.05 Td (RCP) Tj ET
+BT /F1 4.8 Tf 107.05 453.0 Td (Gross) Tj ET
+BT /F1 4.8 Tf 105.85 445.42 Td (Weight) Tj ET
+BT /F1 4.5 Tf 136.39 454.68 Td (kg) Tj ET
+BT /F1 4.5 Tf 136.39 444.58 Td (lb) Tj ET
+BT /F1 4.6 Tf 155.7 455.52 Td (Rate Class) Tj ET
+BT /F1 4.5 Tf 161.82 446.26 Td (Commodity) Tj ET
+BT /F1 4.5 Tf 162.95 440.37 Td (Item No.) Tj ET
+BT /F1 4.8 Tf 206.37 453.0 Td (Chargeable) Tj ET
+BT /F1 4.8 Tf 211.17 445.42 Td (Weight) Tj ET
+BT /F1 4.8 Tf 251.09 454.68 Td (Rate) Tj ET
+BT /F1 4.8 Tf 276.68 442.89 Td (Charge) Tj ET
+BT /F1 5.0 Tf 332.9 448.79 Td (Total) Tj ET
+BT /F1 5.0 Tf 412.44 453.0 Td (Nature and Quantity of Goods) Tj ET
+BT /F1 4.6 Tf 415.24 445.42 Td (\(incl. Dimensions or Volume\)) Tj ET
+BT /F4 8.5 Tf 84.15 426.89 Td (3) Tj ET
+BT /F4 8.5 Tf 105.4 426.89 Td (150.0) Tj ET
+BT /F4 8.5 Tf 136.09 426.89 Td (K) Tj ET
+BT /F4 8.5 Tf 146.2 426.89 Td (Q) Tj ET
+BT /F4 8.5 Tf 218.45 426.89 Td (165.0) Tj ET
+BT /F4 8.5 Tf 277.1 426.89 Td (2.50) Tj ET
+BT /F4 8.5 Tf 344.25 426.89 Td (412.50) Tj ET
+BT /F4 8.0 Tf 381.99 426.89 Td (MOCK WIDGETS & DEMO SAMPLES) Tj ET
+BT /F4 8.0 Tf 381.99 414.69 Td (\(FAKE DATA FOR TESTING ONLY\)) Tj ET
+BT /F4 8.0 Tf 381.99 402.48 Td (2/100x 50x 40 cm) Tj ET
+BT /F4 8.0 Tf 381.99 390.27 Td (1/ 80x 40x 40 cm) Tj ET
+BT /F4 8.0 Tf 381.99 378.06 Td () Tj ET
+BT /F4 8.0 Tf 381.99 365.85 Td () Tj ET
+BT /F4 8.0 Tf 381.99 353.64 Td () Tj ET
+BT /F4 8.0 Tf 381.99 341.43 Td () Tj ET
+BT /F4 8.0 Tf 381.99 329.22 Td () Tj ET
+BT /F4 8.0 Tf 381.99 317.01 Td (TTL VOL:  0.528 CBM) Tj ET
+BT /F4 8.5 Tf 84.15 276.18 Td (3) Tj ET
+BT /F4 8.5 Tf 105.4 276.18 Td (150.0) Tj ET
+BT /F4 8.5 Tf 136.09 276.18 Td (K) Tj ET
+BT /F4 8.5 Tf 344.25 276.18 Td (412.50) Tj ET
+BT /F4 8.0 Tf 381.99 276.18 Td (SLAC: 3 \(MOCK\)) Tj ET
+235.03 271.12 m 235.03 54.73 l S
+65.45 245.86 m 235.03 245.86 l S
+109.78 271.12 m 114.54 261.86 l S
+114.54 261.86 m 185.94 261.86 l S
+185.94 261.86 m 190.7 271.12 l S
+BT /F1 4.6 Tf 135.29 265.23 Td (Weight Charge) Tj ET
+BT /F1 4.8 Tf 83.82 265.23 Td (Prepaid) Tj ET
+BT /F1 4.8 Tf 199.85 265.23 Td (Collect) Tj ET
+150.24 261.86 m 150.24 245.86 l S
+65.45 221.45 m 235.03 221.45 l S
+109.78 245.86 m 114.54 236.6 l S
+114.54 236.6 m 185.94 236.6 l S
+185.94 236.6 m 190.7 245.86 l S
+BT /F1 4.6 Tf 131.84 239.97 Td (Valuation Charge) Tj ET
+150.24 236.6 m 150.24 221.45 l S
+65.45 197.03 m 235.03 197.03 l S
+109.78 221.45 m 114.54 212.18 l S
+114.54 212.18 m 185.94 212.18 l S
+185.94 212.18 m 190.7 221.45 l S
+BT /F1 4.6 Tf 146.79 215.55 Td (Tax) Tj ET
+150.24 212.18 m 150.24 197.03 l S
+65.45 172.61 m 235.03 172.61 l S
+90.74 197.03 m 95.5 187.77 l S
+95.5 187.77 m 204.98 187.77 l S
+204.98 187.77 m 209.74 197.03 l S
+BT /F1 4.6 Tf 116.89 191.13 Td (Total Other Charges Due Agent) Tj ET
+150.24 187.77 m 150.24 172.61 l S
+65.45 148.19 m 235.03 148.19 l S
+90.74 172.61 m 95.5 163.35 l S
+95.5 163.35 m 204.98 163.35 l S
+204.98 163.35 m 209.74 172.61 l S
+BT /F1 4.6 Tf 114.59 166.72 Td (Total Other Charges Due Carrier) Tj ET
+150.24 163.35 m 150.24 148.19 l S
+BT /F4 8.5 Tf 113.39 250.07 Td (412.50) Tj ET
+BT /F4 8.5 Tf 113.39 152.4 Td (135.00) Tj ET
+65.45 127.98 m 235.03 127.98 l S
+150.24 148.19 m 150.24 127.98 l S
+65.45 102.72 m 235.03 102.72 l S
+150.24 127.98 m 150.24 102.72 l S
+74.38 127.98 m 78.54 118.72 l S
+78.54 118.72 m 137.44 118.72 l S
+137.44 118.72 m 141.61 127.98 l S
+158.87 127.98 m 163.03 118.72 l S
+163.03 118.72 m 221.94 118.72 l S
+221.94 118.72 m 226.1 127.98 l S
+BT /F1 4.8 Tf 92.09 122.09 Td (Total Prepaid) Tj ET
+BT /F1 4.8 Tf 176.59 122.09 Td (Total Collect) Tj ET
+BT /F4 8.5 Tf 113.39 106.93 Td (547.50) Tj ET
+150.24 102.72 m 150.24 54.73 l S
+71.4 102.72 m 75.56 93.46 l S
+75.56 93.46 m 139.82 93.46 l S
+139.82 93.46 m 143.99 102.72 l S
+154.7 102.72 m 158.87 93.46 l S
+158.87 93.46 m 226.69 93.46 l S
+226.69 93.46 m 230.86 102.72 l S
+BT /F1 4.5 Tf 79.56 96.83 Td (Currency Conversion Rates) Tj ET
+BT /F1 4.5 Tf 161.28 96.83 Td (CC Charges in Dest. Currency) Tj ET
+65.45 54.73 254.66 23.58 re S
+157.08 78.31 m 161.25 69.04 l S
+161.25 69.04 m 224.31 69.04 l S
+224.31 69.04 m 228.48 78.31 l S
+242.76 78.31 m 246.92 69.04 l S
+246.92 69.04 m 308.21 69.04 l S
+308.21 69.04 m 312.38 78.31 l S
+BT /F1 4.8 Tf 81.29 69.04 Td (For Carrier's Use only) Tj ET
+BT /F1 4.8 Tf 90.89 61.47 Td (at Destination) Tj ET
+BT /F1 4.6 Tf 167.48 72.41 Td (Charges at Destination) Tj ET
+BT /F1 4.6 Tf 253.12 72.41 Td (Total Collect Charges) Tj ET
+BT /F1 5.0 Tf 239.19 264.39 Td (Other Charges) Tj ET
+BT /F4 8.0 Tf 241.57 251.76 Td (MYC) Tj ET
+BT /F4 8.0 Tf 321.3 251.76 Td (120.00 C) Tj ET
+BT /F4 8.0 Tf 380.8 251.76 Td (ZF) Tj ET
+BT /F4 8.0 Tf 470.05 251.76 Td (10.00 C) Tj ET
+BT /F4 8.0 Tf 241.57 239.13 Td (ZD) Tj ET
+BT /F4 8.0 Tf 326.06 239.13 Td (5.00 C) Tj ET
+235.03 197.03 m 517.65 197.03 l S
+BT /F1 4.6 Tf 239.19 190.29 Td (Shipper certifies that the particulars on the face hereof are correct and that insofar as any part of the) Tj ET
+BT /F1 4.6 Tf 239.19 184.23 Td (consignment contains dangerous goods, such part is properly described by name and is in) Tj ET
+BT /F1 4.6 Tf 239.19 178.17 Td (proper condition for carriage by air according to the applicable Dangerous Goods Regulations.) Tj ET
+BT /F4 8.5 Tf 240.98 153.24 Td (SPEEDY MOCK AIR CARGO AGENT) Tj ET
+BT /F4 8.2 Tf 440.3 153.24 Td (MOCK AS AGENT) Tj ET
+BT /F4 8.5 Tf 240.98 142.3 Td (Jane Doe \(MOCK TEST SIGNATURE\)) Tj ET
+0.40 w
+240.98 138.09 m 511.7 138.09 l S
+0.60 w
+BT /F1 5.0 Tf 334.79 131.35 Td (Signature of Shipper or his Agent) Tj ET
+235.03 127.98 m 517.65 127.98 l S
+BT /F4 8.2 Tf 240.98 117.88 Td (FOR ABOVE NAMED CARRIER \(MOCK\)) Tj ET
+BT /F4 8.2 Tf 240.98 106.93 Td (SPEEDY MOCK AIR CARGO AGENT        MOCK AS AGENT) Tj ET
+BT /F4 8.2 Tf 240.98 95.99 Td (2026-JAN-01 10:00   SPRINGFIELD \(MOCK\)) Tj ET
+0.40 w
+240.98 90.09 m 511.7 90.09 l S
+0.60 w
+BT /F1 4.8 Tf 240.2 83.36 Td (Executed on \(date\)) Tj ET
+BT /F1 4.8 Tf 350.95 83.36 Td (at \(place\)) Tj ET
+BT /F1 4.8 Tf 417.88 83.36 Td (Signature of Issuing Carrier or its Agent) Tj ET
+BT /F4 9.5 Tf 380.8 56.41 Td (001-12345675) Tj ET
+BT /F2 7.5 Tf 186.55 30.31 Td (Copy 4 \(Delivery Receipt\) - MOCK SAMPLE FOR TESTING ONLY) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000277 00000 n 
+0000000347 00000 n 
+0000000422 00000 n 
+0000000490 00000 n 
+0000000563 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+14777
+%%EOF

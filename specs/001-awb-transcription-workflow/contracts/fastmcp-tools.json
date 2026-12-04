@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FastMCP Tool Contracts",
+  "description": "JSON Schema definitions for tools exposed by the FastMCP microservice",
+  "tools": [
+    {
+      "name": "classify_document_pages",
+      "description": "Renders pages of a document and detects layout sections to classify each page as an AWB (>= 5 sections with >= 0.85 confidence)",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "document_path": {
+            "type": "string",
+            "description": "Absolute or workspace-relative path to the PDF or image document"
+          }
+        },
+        "required": ["document_path"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "document_name": { "type": "string" },
+          "total_pages": { "type": "integer" },
+          "has_awb": { "type": "boolean" },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "page_number": { "type": "integer" },
+                "is_awb": { "type": "boolean" },
+                "detected_sections_count": { "type": "integer" },
+                "borderline_notice": { "type": ["string", "null"] },
+                "sections": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "section_name": {
+                        "type": "string",
+                        "enum": ["info", "issuer", "routing", "cargo", "charge", "signature"]
+                      },
+                      "bbox": {
+                        "type": "array",
+                        "items": { "type": "number" },
+                        "minItems": 4,
+                        "maxItems": 4,
+                        "description": "[x_min, y_min, x_max, y_max] normalized coordinates (0.0 to 1.0)"
+                      },
+                      "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+                    },
+                    "required": ["section_name", "bbox", "confidence"]
+                  }
+                }
+              },
+              "required": ["page_number", "is_awb", "detected_sections_count", "sections"]
+            }
+          }
+        },
+        "required": ["document_name", "total_pages", "has_awb", "pages"]
+      }
+    },
+    {
+      "name": "validate_awb_section",
+      "description": "Validates an extracted section dictionary against strict Pydantic schemas enforcing IATA rules",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "section_name": {
+            "type": "string",
+            "enum": ["info"]
+          },
+          "data": {
+            "type": "object",
+            "properties": {
+              "airline_prefix": { "type": "string", "pattern": "^\\d{3}$" },
+              "awb_number": { "type": "string" },
+              "shipper_name": { "type": "string" },
+              "shipper_address": { "type": "string" },
+              "consignee_name": { "type": "string" },
+              "consignee_address": { "type": "string" },
+              "issuing_agent_name": { "type": "string" },
+              "issuing_agent_city": { "type": "string" }
+            },
+            "required": [
+              "airline_prefix",
+              "awb_number",
+              "shipper_name",
+              "shipper_address",
+              "consignee_name",
+              "consignee_address",
+              "issuing_agent_name",
+              "issuing_agent_city"
+            ]
+          }
+        },
+        "required": ["section_name", "data"]
+      },
+      "returns": {
+        "type": "object",
+        "properties": {
+          "is_valid": { "type": "boolean" },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field": { "type": "string" },
+                "message": { "type": "string" }
+              },
+              "required": ["field", "message"]
+            }
+          },
+          "validated_data": { "type": ["object", "null"] }
+        },
+        "required": ["is_valid", "errors"]
+      }
+    }
+  ]
+}

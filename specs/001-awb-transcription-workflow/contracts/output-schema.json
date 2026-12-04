@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DocumentShipmentRecord",
+  "description": "Output schema for ./output/<document_name>.json",
+  "type": "object",
+  "properties": {
+    "document_name": { "type": "string" },
+    "total_pages": { "type": "integer", "minimum": 1 },
+    "triage_outcome": {
+      "type": "string",
+      "enum": ["no_awb", "mawb_only"]
+    },
+    "processed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "master_waybills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "waybill_id": { "type": "string" },
+          "waybill_type": { "type": "string", "enum": ["MAWB"] },
+          "source_page_number": { "type": "integer" },
+          "validation_status": {
+            "type": "string",
+            "enum": ["valid", "auto_corrected", "user_injected", "incomplete"]
+          },
+          "info_section": {
+            "type": "object",
+            "properties": {
+              "airline_prefix": { "type": "string", "pattern": "^\\d{3}$" },
+              "awb_number": { "type": "string" },
+              "shipper_name": { "type": "string" },
+              "shipper_address": { "type": "string" },
+              "consignee_name": { "type": "string" },
+              "consignee_address": { "type": "string" },
+              "issuing_agent_name": { "type": "string" },
+              "issuing_agent_city": { "type": "string" }
+            },
+            "required": [
+              "airline_prefix",
+              "awb_number",
+              "shipper_name",
+              "shipper_address",
+              "consignee_name",
+              "consignee_address",
+              "issuing_agent_name",
+              "issuing_agent_city"
+            ]
+          },
+          "validation_issues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field_name": { "type": "string" },
+                "attempted_value": { "type": ["string", "null"] },
+                "error_message": { "type": "string" },
+                "resolution": { "type": "string" }
+              },
+              "required": ["field_name", "error_message", "resolution"]
+            }
+          }
+        },
+        "required": ["waybill_id", "waybill_type", "source_page_number", "validation_status", "info_section"]
+      }
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "document_name",
+    "total_pages",
+    "triage_outcome",
+    "processed_at",
+    "master_waybills"
+  ]
+}
